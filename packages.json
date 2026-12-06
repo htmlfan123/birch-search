@@ -1,0 +1,7 @@
+{
+  "name": "clean-search",
+  "dependencies": {
+    "duck-duck-scrape": "^2.2.7"
+  }
+}
+
